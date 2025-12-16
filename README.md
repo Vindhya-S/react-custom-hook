@@ -1,10 +1,12 @@
-Assignment 5 - React Custom Hook – useFetch
+# Assignment 5 - React Custom Hook – useFetch
 
 # Netilify Link
 
 https://rad-biscuit-5fd38d.netlify.app/
 
 # Github Repo Link
+
+https://github.com/Vindhya-S/react-custom-hook.git
 
 # Overview
 For this task, I created a custom React hook called useFetch to simplify API data fetching. 
