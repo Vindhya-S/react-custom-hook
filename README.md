@@ -1,7 +1,8 @@
 Assignment 5 - React Custom Hook – useFetch
 
 # Netilify Link
-rad-biscuit-5fd38d.netlify.app
+
+https://rad-biscuit-5fd38d.netlify.app/
 
 # Github Repo Link
 
